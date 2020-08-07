@@ -1,4 +1,4 @@
-# Instafolloow #
+# Instafollow #
 
 [[Home]]
 
